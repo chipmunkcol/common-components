@@ -1,0 +1,24 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* antd custom */
+html .ant-pagination .ant-pagination-prev .ant-pagination-item-link,
+html .ant-pagination .ant-pagination-next .ant-pagination-item-link {
+  background-color: #ff6e4e !important;
+  border: 1px solid #ff6e4e !important;
+  color: white !important;
+  padding: 20px 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+html .ant-pagination .ant-pagination-disabled .ant-pagination-item-link {
+  background-color: #f5f5f5 !important;
+  border-color: #d9d9d9 !important;
+  color: #bfbfbf !important;
+}

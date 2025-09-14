@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --btn-default: #ffffff;
+  --btn-primary: #000000;
+  --btn-secondary: #c7c7c7;
+  --btn-border: #d4d3d3;
+
+  --input-bg-default: #ffffff;
+  --input-border-default: #d4d3d3;
+
+  --searchbar-bg-default: transparent;
+  --searchbar-border-default: #c7c7c7;
+
+  --confirmModal-bg-default: #ffffff;
+
+  --card-bg-default: #ffffff;
+  /* --card-border-default: #000000; */
+
+  --foreground-black: #000000;
+  --foreground-default: #1c1c1c;
+  --foreground-primary: #f2f2f2;
+  --foreground-secondary: #f2f2f2;
+  --foreground-tertiary: #28b4e1;
+  --foreground-quaternary: #919191;
+  --foreground-white: #ffffff;
+}
+
+@theme {
+  --color-btn-default: var(--btn-default);
+  --color-btn-primary: var(--btn-primary);
+  --color-btn-secondary: var(--btn-secondary);
+
+  --color-input-bg-default: var(--input-bg-default);
+  --color-input-border-default: var(--input-border-default);
+
+  --color-searchbar-bg-default: var(--searchbar-bg-default);
+  --color-searchbar-border-default: var(--searchbar-border-default);
+
+  --color-confirmModal-bg-default: var(--confirmModal-bg-default);
+
+  --color-card-bg-default: var(--card-bg-default);
+  /* --color-card-border-default: var(--card-border-default); */
+
+  --color-foreground-black: var(--foreground-black);
+  --color-foreground-default: var(--foreground-default);
+  --color-foreground-primary: var(--foreground-primary);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-foreground-tertiary: var(--foreground-tertiary);
+  --color-foreground-quaternary: var(--foreground-quaternary);
+  --color-foreground-white: var(--foreground-white);
+
+  --color-btn-border: var(--btn-border);
+}
