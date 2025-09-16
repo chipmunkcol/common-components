@@ -1,21 +1,21 @@
-import { StrictMode } from "react";
+
+// import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "./index.css";
+import "./styles/index.css";
 import App from "./App.tsx";
 import { ConfigProvider } from "antd";
 
 createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <ConfigProvider
-      theme={{
-        components: {
-          Pagination: {
-            // size: ''
-          },
+  // <StrictMode>
+  <ConfigProvider
+    theme={{
+      components: {
+        Pagination: {
+          // size: ''
         },
-      }}
-    >
-      <App />
-    </ConfigProvider>
-  </StrictMode>
+      },
+    }}
+  >
+    <App />
+  </ConfigProvider>
 );

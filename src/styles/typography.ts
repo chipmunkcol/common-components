@@ -10,6 +10,7 @@ export const typography = {
 
   title01: "font-semibold text-[18px] leading-[24px]",
   title011: "font-bold text-[18px] leading-[24px]",
+  title012: "font-bold text-[18px] leading-[16px]",
   title02: "font-bold text-[16px] leading-[22px]",
   title03: "font-bold text-[14px] leading-[20px]",
 
@@ -26,4 +27,7 @@ export const typography = {
   caption02: "font-semibold text-[10px] leading-[12px]",
   caption03: "font-medium text-[10px] leading-[12px]",
   caption04: "font-semibold text-[8px] leading-[10px]",
+
+  footer01: "font-normal text-[14px] leading-[16px]",
+  footer02: "font-light text-[14px] leading-[16px]",
 };

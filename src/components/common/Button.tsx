@@ -1,6 +1,6 @@
 import { typography } from "../../styles/typography";
 
-interface ButtonProps {
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   color?: "default" | "primary" | "secondary";
   size?: "sm" | "md" | "lg" | "icon";
   height?: "default" | "sm";
@@ -16,6 +16,7 @@ const Button = ({
   border = "none",
   children,
   onClick,
+  ...props
 }: ButtonProps) => {
   const baseStyle = `rounded-lg text-lg`;
 
@@ -49,8 +50,7 @@ const Button = ({
     <button
       onClick={onClick}
       className={buttonClassName}
-      // className="font-medium"
-      // className={` bg-btn-secondary text-foreground-secondary ${baseStyle} ${sizeStyle.md} `}
+      {...props}
     >
       {children}
     </button>

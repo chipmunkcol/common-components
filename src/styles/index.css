@@ -1,7 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --btn-default: #ffffff;
+  --gray-white: #ffffff;
+  --gray-05: #f2f2f2;
+  --gray-10: #e4e4e4;
+  --gray-20: #d4d3d3;
+  --gray-30: #c7c7c7;
+  --gray-40: #ababab;
+  --gray-50: #919191;
+  --gray-60: #777777;
+  --gray-70: #5f5f5f;
+  --gray-80: #333333;
+  --gray-90: #1c1c1c;
+  --gray-black: #000000;
+
+  --btn-default: var(--gray-white);
   --btn-primary: #000000;
   --btn-secondary: #c7c7c7;
   --btn-border: #d4d3d3;
@@ -11,6 +24,9 @@
 
   --searchbar-bg-default: transparent;
   --searchbar-border-default: #c7c7c7;
+
+  --selectbox-bg-default: #ffffff;
+  --selectbox-border-default: #c7c7c7;
 
   --confirmModal-bg-default: #ffffff;
 
@@ -23,7 +39,14 @@
   --foreground-secondary: #f2f2f2;
   --foreground-tertiary: #28b4e1;
   --foreground-quaternary: #919191;
+  --foreground-quinary: #5f5f5f;
   --foreground-white: #ffffff;
+
+  --btn-test: #000000;
+}
+
+.dark {
+  --color-btn-default: var(--color-gray-black);
 }
 
 @theme {
@@ -37,6 +60,9 @@
   --color-searchbar-bg-default: var(--searchbar-bg-default);
   --color-searchbar-border-default: var(--searchbar-border-default);
 
+  --color-selectbox-bg-default: var(--selectbox-bg-default);
+  --color-selectbox-border-default: var(--selectbox-border-default);
+
   --color-confirmModal-bg-default: var(--confirmModal-bg-default);
 
   --color-card-bg-default: var(--card-bg-default);
@@ -48,7 +74,22 @@
   --color-foreground-secondary: var(--foreground-secondary);
   --color-foreground-tertiary: var(--foreground-tertiary);
   --color-foreground-quaternary: var(--foreground-quaternary);
+  --color-foreground-quinary: var(--foreground-quinary);
   --color-foreground-white: var(--foreground-white);
 
   --color-btn-border: var(--btn-border);
+
+  /* 컬러 팔레트 */
+  --color-gray-white: var(--gray-white);
+  --color-gray-05: var(--gray-05);
+  --color-gray-10: var(--gray-10);
+  --color-gray-20: var(--gray-20);
+  --color-gray-30: var(--gray-30);
+  --color-gray-40: var(--gray-40);
+  --color-gray-50: var(--gray-50);
+  --color-gray-60: var(--gray-60);
+  --color-gray-70: var(--gray-70);
+  --color-gray-80: var(--gray-80);
+  --color-gray-90: var(--gray-90);
+  --color-gray-black: var(--gray-black);
 }
